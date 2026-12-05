@@ -1,4 +1,4 @@
-FROM nextcloud:33.0.5-fpm-fpm-alpine
+FROM nextcloud:33.0.5-fpm-alpine
 
 RUN apk add --no-cache supervisor imagemagick ffmpeg
 
